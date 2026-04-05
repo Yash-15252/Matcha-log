@@ -1,30 +1,73 @@
-# Matcha Log
+# 🍵 Matcha Rating Log
 
-A professional web app to log your favourite matcha tins. Add tins with name and rating (1-5), view sortable list, delete/edit. Persistent with localStorage. Vanilla HTML/CSS/JS - no setup needed.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Vanilla](https://img.shields.io/badge/Tech-Vanilla-green.svg)](https://developer.mozilla.org/en-US/docs/Web)
 
-## Features\n- 🎯 Add from scrollable dropdown (20+ popular matcha types + custom)\n- 📊 Sort by name/rating + live stats (avg rating, top tin highlighted)\n- ✏️ Edit/delete with enhanced prompts\n- 📱 Info slider (matcha facts, auto/manual navigation)\n- ✨ Smooth animations, fully responsive\n- 🎨 Matcha palette (solid greens/creams), localStorage persistence
+Professional vanilla JS app to track, rate, and sort your matcha collection. Interactive dropdowns, animated slider with facts, live stats. No setup - instant in browser.
 
-## Quick Start
-1. Open `index.html` in any browser (double-click or drag to browser).
-2. Add, sort, enjoy!
+## ✨ Features
 
-## Screenshots
-(Add screenshots here after testing)
+- **🎯 Smart Dropdown**: Scroll 20+ premium matcha types (Ippodo, Marukyu) + custom
+- **📊 Live Stats**: Average rating, top tin highlighted (golden glow)
+- **🔄 Smart Sorting**: Name A-Z/Z-A, Rating high/low
+- **📱 Info Carousel**: Auto/manual matcha facts slider
+- **✏️ Full CRUD**: Add/edit/delete with smooth animations
+- **💾 Persistent**: localStorage saves your logs
+- **📱 Responsive**: Mobile/desktop perfect
+- **🎨 Matcha Theme**: Solid greens, creams, professional polish
 
-## Tech
-- HTML5 semantic
-- CSS3 animations/transitions
-- Vanilla JS + localStorage
+## 🚀 Quick Start
 
-## GitHub Upload
+1. Download/unzip
+2. Double-click `index.html` (or drag to browser)
+3. Add tins, rate, sort - enjoy!
+
+**Live Demo**: [View on GitHub Pages](https://yash-15252.github.io/matcha-log/) *(after deploy)*
+
+## 📱 Screenshots
+
+![Hero Slider](screenshots/slider.png)
+![Add & Stats](screenshots/add-stats.png)
+![Collection List](screenshots/list.png)
+
+*(Add your screenshots here)*
+
+## 🛠 Tech Stack
+
+| Tech | Details |
+|------|---------|
+| HTML5 | Semantic structure |
+| CSS3 | Animations, Grid, Custom props |
+| Vanilla JS | localStorage, event handling |
+
+**No dependencies** - 100% portable.
+
+## 📂 Structure
+
 ```
-cd matcha-log
-git init
-git add .
-git commit -m "Initial: Matcha Log app"
-gh repo create matcha-log --public -y
-git push -u origin main
+matcha-log/
+├── index.html     # Main app
+├── style.css      # Matcha theme + animations
+├── script.js      # Logic + interactivity
+├── README.md      # This file
+└── TODO.md        # Development notes
 ```
 
-Live demo: [Link after deploy]
+## 🤝 Contributing
+
+1. Fork repo
+2. Create branch `feat/your-feature`
+3. Commit & PR
+
+## 📄 License
+
+MIT - Free to use/modify.
+
+## 🙏 Credits
+
+Built with ❤️ for matcha lovers. *Chado o nasunde kudasai* ☕
+
+---
+
+⭐ **Star if useful!** Questions? Open issue.
 
