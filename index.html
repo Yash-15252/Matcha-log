@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matcha Log</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Info Slider - New for informative content -->
+    <section class="info-slider">
+      <div class="slider-container">
+        <div class="slide active">
+          <h2>🌿 What is Matcha?</h2>
+          <p>Finely stone-ground powder of specially grown green tea leaves. High in antioxidants &amp; L-theanine for focus!</p>
+        </div>
+        <div class="slide">
+          <h2>☕ Ceremonial vs Culinary</h2>
+          <p>Ceremonial: Top-grade for straight whisking. Culinary: Perfect for lattes, desserts, cooking.</p>
+        </div>
+        <div class="slide">
+          <h2>⭐ How to Choose</h2>
+          <p>Vibrant green color, smooth no-grit texture. Trusted brands: Ippodo, Marukyu Koyamaen, Aiya.</p>
+        </div>
+        <div class="slide">
+          <h2>🥄 Rating Guide</h2>
+          <p>5⭐ Umami perfection | 4⭐ Daily delight | 3⭐ Good base | 2-1⭐ Practice/culinary blends</p>
+        </div>
+        <div class="slide-dots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+          <span class="dot" data-slide="3"></span>
+        </div>
+      </div>
+    </section>
+
+    <header>
+      <h1>🍵 Favourite Matcha Log</h1>
+      <p>Track &amp; rate your tins • Scroll dropdown with popular types • Stats &amp; sorting</p>
+    </header>
+
+    <section class="add-section">
+      <h2>Add New Tin</h2>
+      <form id="addForm">
+        <div class="form-group">
+          <label for="tinName">Matcha Type:</label>
+          <input list="matchaTypes" id="tinName" placeholder="Scroll/select popular types or type custom..." required>
+          <datalist id="matchaTypes">
+            <!-- Populated dynamically by JS -->
+          </datalist>
+        </div>
+        <div class="form-group">
+          <label for="rating">Rating:</label>
+          <input type="range" id="rating" min="1" max="5" value="5" step="1">
+          <span id="ratingValue">5</span>/5 ⭐
+        </div>
+        <button type="submit" class="btn btn-primary">Add Tin</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <div class="controls">
+        <h2>Your Collection (<span id="tinCount">0</span>)</h2>
+        <div class="stats">
+          Average Rating: <span id="avgRating">-</span> | Top Rated: <span id="bestTin">-</span>
+        </div>
+        <div class="sort-buttons">
+          <button class="btn btn-secondary" data-sort="name-asc">Name A-Z</button>
+          <button class="btn btn-secondary" data-sort="name-desc">Name Z-A</button>
+          <button class="btn btn-secondary" data-sort="rating-desc">Rating High</button>
+          <button class="btn btn-secondary" data-sort="rating-asc">Rating Low</button>
+        </div>
+      </div>
+      <ul id="tinList" class="tin-list"></ul>
+      <p id="emptyState" class="empty-state">No tins yet. Add your first matcha above! 🍵</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
